@@ -4,7 +4,7 @@ function SubString(str, substr) {
 }
 console.log(SubString("abcd", "cd"));
 //  //  //
-
+// 1st Solution;
 function isSubString(str, substr) {
     for (let i = 0; i <= str.length -  substr.length; i++) {
       let match = true;
